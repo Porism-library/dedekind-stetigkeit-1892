@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: dedekind-stetigkeit-1892
+scan: {provider: hathitrust, provider_id: "mdp.39015073161625", sha256: e9708a821ac8e90d3a8c5eef9f62c55b16b43a36269bfdec68802df7a009ace6}
