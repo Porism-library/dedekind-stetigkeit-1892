@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 23
+    where: "paragraph before the principle, \"Im vorigen Paragraphen ist darauf aufmerksam gemacht\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page prints \"Im vorigen Paragraphen\" as transcribed; the words refer to §. 2 (ch2, law III, the cut made by a point p). The printed words are kept and the comment <!-- XREF: ch2, §. 2 --> is added after \"Paragraphen\", as the standing rule for references into another entry asks; no xref element."
+summary: "One finding, settled on PDF 23: the printed reference \"Im vorigen Paragraphen\" to §. 2 lacked its XREF comment, which is now added; the words themselves match the scan. Nothing else in the entry needed changing."
