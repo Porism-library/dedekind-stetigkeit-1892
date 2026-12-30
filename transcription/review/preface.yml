@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 13
+    where: "top of page 1, heading over the Vorwort"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page shows the book's title 'Stetigkeit und irrationale Zahlen.' over a short rule, and no 'Vorwort' heading. That is the head-title of the whole book repeated on its first text page, not a heading of the preface. The contents (PDF 11) names this entry 'Vorwort', and the text calls itself 'dieses Vorwort' (PDF 15). The entry already records this in a comment and in left-out.yml, so nothing needs to change."
+summary: "One reviewer had a single low-confidence finding: the book title printed above the preface is left out. I rejected it because it is the book's head-title, not a heading of this entry, and the comment and left-out.yml already record the choice. The file is unchanged."
