@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="dedication" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints no heading; "Widmung" is the survey's title for this entry. -->
     <title>Widmung</title>
-    <p>
-        Not yet transcribed (printed pages [v]).
-    </p>
+    <!-- page [v] (PDF 9) -->
+    <!-- The dedication is one sentence set centred in lines of different sizes; each printed line is a paragraph here. "Dr. jur." is set in roman (Antiqua), the rest in Fraktur; the name in a large ornamental black-letter, "Braunschweig" letter-spaced. -->
+    <p>Seinem geliebten Vater,</p>
+    <p>dem</p>
+    <p>Geh. Hofrath, Professor, Dr. jur.</p>
+    <p>Julius Levin Ulrich Dedekind</p>
+    <p>in</p>
+    <p>Braunschweig</p>
+    <p>bei</p>
+    <!-- "funfzigjährigen" without umlaut on the u, as printed (a spelling of the time). The Fraktur double hyphen in "Amts=Jubiläums" is written as a hyphen (conventions). -->
+    <p>Gelegenheit seines funfzigjährigen Amts-Jubiläums am 26. April 1872</p>
+    <p>gewidmet.</p>
 </preface>
