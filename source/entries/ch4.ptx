@@ -7,8 +7,8 @@
     <p>
         Durch die letzten Worte ist schon hinreichend angedeutet, auf welche Art das unstetige
         Gebiet <m>R</m> der rationalen Zahlen zu einem stetigen vervollständigt werden muß. In
-        <xref ref="ch1" text="custom">§. 1</xref> ist hervorgehoben
-        (<xref ref="ch1-law-3" text="custom">III</xref>), daß jede rationale Zahl <m>a</m> eine
+        §. 1<!-- XREF: ch1, §. 1 --> ist hervorgehoben
+        (III<!-- XREF: ch1, III -->), daß jede rationale Zahl <m>a</m> eine
         Zerlegung des Systems <m>R</m> in zwei Classen <m>A_1</m>, <m>A_2</m> von der Art
         hervorbringt, daß jede Zahl <m>a_1</m> der ersten Classe <m>A_1</m> kleiner ist, als jede
         Zahl <m>a_2</m> der zweiten Classe <m>A_2</m>; die Zahl <m>a</m> ist entweder die größte
@@ -182,7 +182,7 @@
         Giebt es aber 3) in <m>A_1</m> wenigstens zwei verschiedene Zahlen <m>a'_1 = b'_2</m>
         und <m>a''_1 = b''_2</m>, welche nicht in <m>B_1</m> enthalten sind, so giebt es deren
         auch unendlich viele, weil alle die unendlich vielen zwischen <m>a'_1</m> und
-        <m>a''_1</m> liegenden Zahlen (<xref ref="ch1-law-2" text="custom">§. 1. II.</xref>)
+        <m>a''_1</m> liegenden Zahlen (§. 1. II.<!-- XREF: ch1, §. 1. II. -->)
         offenbar in <m>A_1</m>, aber nicht in <m>B_1</m> enthalten sind. In diesem Falle nennen
         wir die diesen beiden wesentlich verschiedenen Schnitten <m>(A_1, A_2)</m> und
         <m>(B_1, B_2)</m> entsprechenden Zahlen <m>\alpha</m> und <m>\beta</m> ebenfalls

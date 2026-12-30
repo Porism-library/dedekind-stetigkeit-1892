@@ -1,0 +1,11 @@
+entry: ch4
+decisions:
+  - pdf_page: 24
+    pdf_pages: [24, 28]
+    where: "first paragraph, \"In §. 1 ist hervorgehoben (III)\"; case 3), \"(§. 1. II.)\""
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "references into ch1 were direct xrefs; conventions.md (citing a law) and the standing rules want the printed words with an XREF comment for another entry. Now: §. 1<!-- XREF: ch1, §. 1 -->, III<!-- XREF: ch1, III -->, §. 1. II.<!-- XREF: ch1, §. 1. II. -->"
+summary: "The single reviewer found nothing. I checked all six page images (PDF 24-29) against the text, and every display, word and paragraph matches; the algebraic identities on PDF 26 also check out. The one change: the three references into §. 1 are now the printed words with XREF comments instead of direct xrefs, as the conventions require."
