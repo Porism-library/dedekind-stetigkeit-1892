@@ -16,3 +16,10 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **old surd**: The root sign is printed with no bar over the radicand (√2). Write \sqrt{2}. Write: `\sqrt{2}`. (see PDF 32)
 - **λ**: λ, the integer with λ² < D < (λ+1)², in § 4 (PDF 25-26). The OCR reads it as "4". Write \lambda. Write: `\lambda`. (see PDF 25, 26)
 - **solidus fraction**: Half is printed as a small solidus fraction ¹/₂ before the letter. Write it "\tfrac{1}{2}p". Write: `\tfrac{1}{2}p`. (see PDF 32)
+- **minus sign**: The minus sign is printed as a long dash between the terms (a — b). Write `-`, as in `a - b`. (see PDF 18, 19)
+- **> <**: Greater-than and less-than in mathematics are written `\gt` and `\lt`, never as bare `>` / `<`. (see PDF 19)
+
+## Structure
+
+- **numbered laws**: The laws printed as paragraphs opening "I.", "II.", "III." (§§ 1, 2, 5) are `fact` blocks whose `title` is the bare numeral (`<title>II</title>`), with ids `chN-law-K` (`ch1-law-2`), and a comment giving the printed opening. When the printed paragraph goes on after the law with other matter (a definition, PDF 19), only the law goes in the `fact`; the rest follows at once as a plain `p` with a comment saying it continues the printed paragraph. Words that belong to the law's own sentence stay in it (§ 2, I., PDF 20). (see PDF 19, 20)
+- **citing a law**: A citation such as "§. 1. II." keeps the printed words. Within the same entry it is `<xref ref="ch1-law-2" text="custom">§. 1. II.</xref>`; in another entry it is the printed words followed by `<!-- XREF: ch1, §. 1. II. -->` (target entry id, then the printed label), which a script later turns into the link. (see PDF 19)
