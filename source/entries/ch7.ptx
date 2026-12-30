@@ -1,8 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 7. Infinitesimal-Analysis -->
+<!-- Original: §. 7. Infinitesimal-Analysis. -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Infinitesimal-Analysis</title>
+
+    <!-- page 22 (PDF 34): the chapter begins below the end of §. 6 -->
     <p>
-        Not yet transcribed (printed pages 22-24).
+        Es soll hier nur noch zum Schluß der Zusammenhang beleuchtet werden, welcher zwischen
+        unseren bisherigen Betrachtungen und gewissen Hauptsätzen der Infinitesimal-Analysis
+        besteht.
+    </p>
+
+    <p>
+        Man sagt, daß eine veränderliche Größe <m>x</m>, welche successive bestimmte
+        Zahlwerthe durchläuft, sich einem festen <term>Grenzwerth</term> <m>\alpha</m> nähert,
+        wenn <m>x</m> im Laufe des Processes definitiv zwischen je zwei Zahlen zu liegen
+        kommt, zwischen denen <m>\alpha</m> selbst liegt, oder was dasselbe ist, wenn die
+        Differenz <m>x - \alpha</m> absolut genommen unter jeden<!-- a raised speck between
+        "jeden" and "gegebenen" on the page, not a mark --> gegebenen, von Null verschiedenen
+        Werth definitiv herabsinkt.
+    </p>
+
+    <!-- The theorem is printed in quotation marks inside the paragraph, not set off as a
+         theorem; kept as a quotation, as §. 6 (ch6) does with its general theorem. -->
+    <p>
+        Einer der wichtigsten Sätze lautet folgendermaßen: <q>Wächst eine Größe <m>x</m>
+        beständig, aber nicht über alle Grenzen, so nähert sie sich einem Grenzwerth.</q>
+    </p>
+
+    <p>
+        Ich beweise ihn auf folgende Art. Der Voraussetzung nach giebt es eine und folglich
+        auch unendlich viele Zahlen <m>\alpha_2</m> von der Art, daß stets
+        <m>x \lt \alpha_2</m> bleibt; ich bezeichne mit <m>\mathfrak{A}_2</m> das System aller
+        dieser Zahlen <m>\alpha_2</m>, mit <m>\mathfrak{A}_1</m> das System aller anderen
+        Zahlen <m>\alpha_1</m>; jede der letzteren hat die Eigenschaft, daß im Laufe des
+        Processes definitiv <m>x \geqq \alpha_1</m> wird, mithin ist jede Zahl
+        <m>\alpha_1</m> kleiner als jede Zahl <m>\alpha_2</m>, und folglich existirt eine Zahl
+        <m>\alpha</m>, welche entweder die größte in <m>\mathfrak{A}_1</m> oder die kleinste in
+        <m>\mathfrak{A}_2</m> ist (§. 5. IV.<!-- XREF: ch5, §. 5. IV. -->). Das Erstere kann
+        nicht der Fall sein, weil <m>x</m> nie aufhört, zu wachsen, also ist <m>\alpha</m> die
+        kleinste Zahl in <m>\mathfrak{A}_2</m>.
+        <!-- page 23 (PDF 35) -->
+        Welche Zahl <m>\alpha_1</m> man nun auch nehmen mag, so wird schließlich definitiv
+        <m>\alpha_1 \lt x \lt \alpha</m> sein, d. h. <m>x</m> nähert sich dem Grenzwerthe
+        <m>\alpha</m>.
+    </p>
+
+    <p>
+        Dieser Satz ist äquivalent mit dem Princip der Stetigkeit, d. h. er verliert seine
+        Gültigkeit, sobald man auch nur eine reelle Zahl in dem Gebiete <m>\mathfrak{R}</m> als
+        nicht vorhanden ansieht; oder anders ausgedrückt: ist dieser Satz richtig, so ist auch
+        der Satz IV in §. 5<!-- XREF: ch5, §. 5. IV. --> richtig.
+    </p>
+
+    <!-- As above, the theorem is printed in quotation marks inside the paragraph. -->
+    <p>
+        Ein anderer, mit diesem ebenfalls äquivalenter Satz der Infinitesimal-Analysis,
+        welcher noch öfter zur Anwendung kommt, lautet folgendermaßen: <q>Läßt sich in dem
+        Aenderungsprocesse einer Größe <m>x</m> für jede gegebene positive Größe
+        <m>\delta</m> auch eine entsprechende Stelle angeben, von welcher ab <m>x</m> sich um
+        Weniger als <m>\delta</m> ändert, so nähert sich <m>x</m> einem Grenzwerth.</q>
+    </p>
+
+    <p>
+        Diese Umkehrung des leicht zu beweisenden Satzes, daß jede veränderliche Größe, welche
+        sich einem Grenzwerth nähert, sich zuletzt um Weniger ändert, als irgend eine gegebene
+        positive Größe, kann ebensowohl aus dem vorhergehenden Satze wie direct aus dem
+        Princip der Stetigkeit abgeleitet werden. Ich schlage den letzteren Weg ein. Es sei
+        <m>\delta</m> eine beliebige positive Größe (d. h. <m>\delta \gt 0</m>), so wird der
+        Annahme zufolge ein Augenblick eintreten, von welchem ab <m>x</m> sich um Weniger als
+        <m>\delta</m> ändern wird, d. h. wenn <m>x</m> in diesem Augenblick den Werth
+        <m>a</m> besitzt, so wird in der Folge<!-- a speck before "stets" on the page, not a
+        mark --> stets <m>x \gt a - \delta</m> und <m>x \lt a + \delta</m> sein. Ich lasse nun
+        einstweilen die ursprüngliche Annahme fallen, und halte nur die soeben bewiesene
+        Thatsache fest, daß alle späteren Werthe der Veränderlichen <m>x</m> zwischen zwei
+        angebbaren, endlichen Werthen liegen. Hierauf gründe ich eine doppelte Eintheilung
+        aller reellen Zahlen. In das System <m>\mathfrak{A}_2</m> nehme ich eine Zahl
+        <m>\alpha_2</m> (z. B. <m>a + \delta</m>) auf, wenn im Laufe des Processes definitiv
+        <m>x \leqq \alpha_2</m> wird; in das System <m>\mathfrak{A}_1</m> nehme ich jede nicht
+        in <m>\mathfrak{A}_2</m> enthaltene Zahl auf; ist <m>\alpha_1</m> eine solche Zahl, so
+        wird, wie weit auch der Proceß vorgeschritten sein mag, es noch unendlich oft
+        eintreten, daß <m>x \gt \alpha_1</m> ist. Da jede Zahl <m>\alpha_1</m> kleiner ist als
+        jede
+        <!-- page 24 (PDF 36) -->
+        Zahl <m>\alpha_2</m>, so giebt es eine völlig bestimmte Zahl <m>\alpha</m>, welche
+        diesen Schnitt <m>(\mathfrak{A}_1, \mathfrak{A}_2)</m> des Systems
+        <m>\mathfrak{R}</m> hervorbringt, und welche ich den <term>oberen Grenzwerth</term>
+        der stets endlich bleibenden Veränderlichen <m>x</m> nennen will. Ebenso wird durch
+        das Verhalten der Veränderlichen <m>x</m> ein zweiter Schnitt
+        <m>(\mathfrak{B}_1, \mathfrak{B}_2)</m> des Systems <m>\mathfrak{R}</m>
+        hervorgebracht: eine Zahl <m>\beta_1</m> (z. B. <m>a - \delta</m>) wird in
+        <m>\mathfrak{B}_1</m> aufgenommen, wenn im Laufe des Processes definitiv
+        <m>x \geqq \beta_1</m> wird; jede andere, in <m>\mathfrak{B}_2</m> aufzunehmende Zahl
+        <m>\beta_2</m> hat die Eigenschaft, daß niemals definitiv <m>x \geqq \beta_2</m>, also
+        immer noch unendlich oft <m>x \lt \beta_2</m> wird; die Zahl <m>\beta</m>, durch welche
+        dieser Schnitt hervorgebracht wird, heiße der <term>untere Grenzwerth</term> der
+        Veränderlichen <m>x</m>. Die beiden Zahlen <m>\alpha</m>, <m>\beta</m> sind offenbar
+        auch durch die folgende Eigenschaft charakterisirt: ist <m>\varepsilon</m> eine
+        beliebig kleine positive Größe, so wird stets definitiv
+        <m>x \lt \alpha + \varepsilon</m> und <m>x \gt \beta - \varepsilon</m>, aber niemals
+        wird definitiv <m>x \lt \alpha - \varepsilon</m>, und niemals definitiv
+        <m>x \gt \beta + \varepsilon</m>. Nun sind zwei Fälle möglich. Sind <m>\alpha</m> und
+        <m>\beta</m> verschieden von einander, so ist nothwendig <m>\alpha \gt \beta</m>, weil
+        stets <m>\alpha_2 \geqq \beta_1</m> ist; die Veränderliche <m>x</m> oscillirt und
+        erleidet, wie weit der Proceß auch vorgeschritten sein mag, immer noch Aenderungen,
+        deren Betrag den Werth <m>(\alpha - \beta) - 2\varepsilon</m> übertrifft, wo
+        <m>\varepsilon</m> eine beliebig kleine positive Größe bedeutet. Die ursprüngliche
+        Annahme, zu der ich erst jetzt zurückkehre, steht aber im Widerspruch mit dieser
+        Consequenz; es bleibt daher nur der zweite Fall <m>\alpha = \beta</m> übrig, und da
+        schon bewiesen ist, daß, wie klein auch die positive Größe <m>\varepsilon</m> sein
+        mag, immer definitiv <m>x \lt \alpha + \varepsilon</m> und
+        <m>x \gt \beta - \varepsilon</m> wird, so nähert sich <m>x</m> dem Grenzwerth
+        <m>\alpha</m>, was zu beweisen war.
+    </p>
+
+    <p>
+        Diese Beispiele mögen genügen, um den Zusammenhang zwischen dem Princip der Stetigkeit
+        und der Infinitesimal-Analysis darzulegen.
     </p>
 </chapter>
