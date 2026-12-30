@@ -1,0 +1,10 @@
+entry: dedication
+decisions:
+  - pdf_page: 9
+    where: "lines 8-9 of the dedication (\"Gelegenheit ... Amts-Jubiläums\" / \"am 26. April 1872\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page prints these as two centred lines. The transcription joined them in one p, against its own comment that each printed line is a paragraph. They are now split into two p elements; the words are unchanged."
+summary: "One finding, fixed: two printed lines of the dedication that had been joined into one paragraph are split, so each line is its own paragraph, as on the page and as the layout comment says. The rest of the text matches the scan, and the original has no slips."
