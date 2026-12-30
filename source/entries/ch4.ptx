@@ -1,8 +1,244 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 4. Schöpfung der irrationalen Zahlen -->
+<!-- Original: §. 4. Schöpfung der irrationalen Zahlen. -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Schöpfung der irrationalen Zahlen</title>
+
+    <!-- page 12 (PDF 24): the chapter begins below the end of §. 3 -->
     <p>
-        Not yet transcribed (printed pages 12-17).
+        Durch die letzten Worte ist schon hinreichend angedeutet, auf welche Art das unstetige
+        Gebiet <m>R</m> der rationalen Zahlen zu einem stetigen vervollständigt werden muß. In
+        <xref ref="ch1" text="custom">§. 1</xref> ist hervorgehoben
+        (<xref ref="ch1-law-3" text="custom">III</xref>), daß jede rationale Zahl <m>a</m> eine
+        Zerlegung des Systems <m>R</m> in zwei Classen <m>A_1</m>, <m>A_2</m> von der Art
+        hervorbringt, daß jede Zahl <m>a_1</m> der ersten Classe <m>A_1</m> kleiner ist, als jede
+        Zahl <m>a_2</m> der zweiten Classe <m>A_2</m>; die Zahl <m>a</m> ist entweder die größte
+        Zahl der Classe <m>A_1</m>, oder die kleinste Zahl der Classe <m>A_2</m>. Ist nun irgend
+        eine Eintheilung des Systems <m>R</m> in zwei Classen <m>A_1</m>, <m>A_2</m> gegeben,
+        welche nur <em>die</em> charakteristische Eigenschaft besitzt, daß jede Zahl <m>a_1</m> in
+        <m>A_1</m> kleiner ist, als jede Zahl <m>a_2</m> in <m>A_2</m>, so wollen wir der Kürze
+        halber eine solche Eintheilung einen <term>Schnitt</term> nennen und mit
+        <m>(A_1, A_2)</m> bezeichnen. Wir können dann sagen, daß jede rationale Zahl <m>a</m>
+        einen Schnitt oder eigentlich zwei Schnitte hervorbringt, welche wir aber nicht als
+        wesentlich verschieden ansehen wollen; dieser Schnitt hat <em>außerdem</em> die
+        Eigenschaft, daß entweder unter den Zahlen der ersten Classe eine größte, oder unter den
+        Zahlen der zweiten Classe
+        <!-- page 13 (PDF 25) -->
+        eine kleinste existirt. Und umgekehrt, besitzt ein Schnitt auch diese Eigenschaft, so
+        wird er durch diese größte oder kleinste rationale Zahl hervorgebracht.
+    </p>
+
+    <p>
+        Aber man überzeugt sich leicht, daß auch unendlich viele Schnitte existiren, welche
+        nicht durch rationale Zahlen hervorgebracht werden. Das nächstliegende Beispiel ist
+        folgendes.
+    </p>
+
+    <p>
+        Es sei <m>D</m> eine positive ganze Zahl, aber nicht das Quadrat einer ganzen Zahl, so
+        giebt es eine positive ganze Zahl <m>\lambda</m> von der Art, daß
+        <md>
+            \lambda^2 \lt D \lt (\lambda + 1)^2
+        </md>
+        wird.
+    </p>
+
+    <p>
+        Nimmt man in die zweite Classe <m>A_2</m> jede positive rationale Zahl <m>a_2</m> auf,
+        deren Quadrat <m>\gt D</m> ist, in die erste Classe <m>A_1</m> aber alle anderen
+        rationalen Zahlen <m>a_1</m>, so bildet diese Eintheilung einen Schnitt
+        <m>(A_1, A_2)</m>, d. h. jede Zahl <m>a_1</m> ist kleiner als jede Zahl <m>a_2</m>. Ist
+        nämlich <m>a_1 = 0</m> oder negativ, so ist <m>a_1</m> schon aus diesem Grunde kleiner
+        als jede Zahl <m>a_2</m>, weil diese zufolge der Definition positiv ist; ist aber
+        <m>a_1</m> positiv, so ist ihr Quadrat <m>\leqq D</m>, und folglich ist <m>a_1</m> kleiner
+        als jede positive Zahl <m>a_2</m>, deren Quadrat <m>\gt D</m> ist.
+    </p>
+
+    <p>
+        Dieser Schnitt wird aber durch keine rationale Zahl hervorgebracht. Um dies zu
+        beweisen, muß vor Allem gezeigt werden, daß es keine rationale Zahl giebt, deren
+        Quadrat <m>= D</m> ist. Obgleich dies aus den ersten Elementen der Zahlentheorie bekannt
+        ist, so mag doch hier der folgende indirecte Beweis Platz finden. Giebt es eine
+        rationale Zahl, deren Quadrat <m>= D</m> ist, so giebt es auch zwei positive ganze
+        Zahlen <m>t</m>, <m>u</m>, welche der Gleichung
+        <md>
+            t^2 - Du^2 = 0
+        </md>
+        genügen, und man darf annehmen, daß <m>u</m> die
+        <em>kleinste</em><!-- The page has a reader's pen stroke across the "n" of the
+        letter-spaced "kleinste"; the other letters are clear. --> positive ganze Zahl ist,
+        welche die Eigenschaft besitzt, daß ihr Quadrat durch Multiplication mit <m>D</m> in
+        das Quadrat einer ganzen Zahl <m>t</m> verwandelt wird. Da nun offenbar
+        <md>
+            \lambda u \lt t \lt (\lambda + 1) u
+        </md>
+        <!-- page 14 (PDF 26) -->
+        ist, so wird die Zahl
+        <md>
+            u' = t - \lambda u
+        </md>
+        eine positive ganze Zahl, und zwar <em>kleiner</em> als <m>u</m>. Setzt man ferner
+        <md>
+            t' = Du - \lambda t,
+        </md>
+        so wird <m>t'</m> ebenfalls eine positive ganze Zahl, und es ergiebt sich
+        <md>
+            t'^2 - Du'^2 = (\lambda^2 - D) (t^2 - Du^2) = 0,
+        </md>
+        was mit der Annahme über <m>u</m> im Widerspruch steht.
+    </p>
+
+    <p>
+        Mithin ist das Quadrat einer jeden rationalen Zahl <m>x</m> entweder <m>\lt D</m> oder
+        <m>\gt D</m>. Hieraus folgt nun leicht, daß es weder in der Classe <m>A_1</m> eine
+        größte, noch in der Classe <m>A_2</m> eine kleinste Zahl giebt. Setzt man nämlich
+        <md>
+            y = \frac{x(x^2 + 3D)}{3x^2 + D},
+        </md>
+        so ist
+        <md>
+            y - x = \frac{2x(D - x^2)}{3x^2 + D}
+        </md>
+        und
+        <md>
+            y^2 - D = \frac{(x^2 - D)^3}{(3x^2 + D)^2}.
+        </md>
+    </p>
+
+    <p>
+        Nimmt man hierin für <m>x</m> eine positive Zahl aus der Classe <m>A_1</m>, so ist
+        <m>x^2 \lt D</m>, und folglich wird <m>y \gt x</m>, und <m>y^2 \lt D</m>, also gehört
+        <m>y</m> ebenfalls der Classe <m>A_1</m> an. Setzt man aber für <m>x</m> eine Zahl aus
+        der Classe <m>A_2</m>, so ist <m>x^2 \gt D</m>, und folglich wird <m>y \lt x</m>,
+        <m>y \gt 0</m>, und <m>y^2 \gt D</m>, also gehört <m>y</m> ebenfalls der Classe
+        <m>A_2</m> an. Dieser Schnitt wird daher durch keine rationale Zahl hervorgebracht.
+    </p>
+
+    <p>
+        In dieser Eigenschaft, daß nicht alle Schnitte durch rationale Zahlen hervorgebracht
+        werden, besteht die Unvollständigkeit oder Unstetigkeit des Gebietes <m>R</m> aller
+        rationalen Zahlen.
+    </p>
+
+    <p>
+        Jedesmal nun, wenn ein Schnitt <m>(A_1, A_2)</m> vorliegt, welcher durch keine
+        rationale Zahl hervorgebracht wird, so <em>erschaffen</em> wir eine neue, eine
+        <term>irrationale Zahl</term> <m>\alpha</m>, welche wir als durch diesen Schnitt
+        <m>(A_1, A_2)</m> vollständig definirt ansehen; wir werden sagen, daß die Zahl
+        <m>\alpha</m> diesem Schnitt entspricht, oder daß sie diesen Schnitt
+        <!-- page 15 (PDF 27) -->
+        hervorbringt. Es entspricht also von jetzt ab jedem bestimmten Schnitt eine und nur eine
+        bestimmte rationale oder irrationale Zahl und wir sehen zwei Zahlen stets und nur dann
+        als <term>verschieden</term> oder <term>ungleich</term> an, wenn sie wesentlich
+        verschiedenen Schnitten entsprechen.
+    </p>
+
+    <p>
+        Um nun eine Grundlage für die Anordnung aller <term>reellen</term>, d. h. aller
+        rationalen und irrationalen Zahlen zu gewinnen, müssen wir zunächst die Beziehungen
+        zwischen irgend zwei Schnitten <m>(A_1, A_2)</m> und <m>(B_1, B_2)</m> untersuchen,
+        welche durch irgend zwei Zahlen <m>\alpha</m> und <m>\beta</m> hervorgebracht werden.
+        Offenbar ist ein Schnitt <m>(A_1, A_2)</m> schon vollständig gegeben, wenn eine der
+        beiden Classen, z. B. die erste <m>A_1</m>, bekannt ist, weil die zweite <m>A_2</m> aus
+        allen nicht in <m>A_1</m> enthaltenen rationalen Zahlen besteht, und die
+        charakteristische Eigenschaft einer solchen ersten Classe <m>A_1</m> liegt darin, daß
+        sie, wenn die Zahl <m>a_1</m> in ihr enthalten ist, auch alle kleineren Zahlen als
+        <m>a_1</m> enthält. Vergleicht man nun zwei solche erste Classen <m>A_1</m>, <m>B_1</m>
+        mit einander, so kann es 1) sein, daß sie vollständig identisch sind, d. h., daß jede in
+        <m>A_1</m> enthaltene Zahl <m>a_1</m> auch in <m>B_1</m>, und daß jede in <m>B_1</m>
+        enthaltene Zahl <m>b_1</m> auch in <m>A_1</m> enthalten ist. In diesem Falle ist dann
+        nothwendig auch <m>A_2</m> identisch mit <m>B_2</m>, die beiden Schnitte sind
+        vollständig identisch, was wir in Zeichen durch <m>\alpha = \beta</m> oder
+        <m>\beta = \alpha</m> andeuten.
+    </p>
+
+    <p>
+        Sind aber die beiden Classen <m>A_1</m>, <m>B_1</m> nicht identisch, so giebt es in der
+        einen, z. B. in <m>A_1</m>, eine Zahl <m>a'_1 = b'_2</m>, welche nicht in der anderen
+        <m>B_1</m> enthalten ist, und welche sich folglich in <m>B_2</m> vorfindet; mithin sind
+        gewiß alle in <m>B_1</m> enthaltenen Zahlen <m>b_1</m> kleiner als diese Zahl
+        <m>a'_1 = b'_2</m>, und folglich sind alle Zahlen <m>b_1</m> auch in <m>A_1</m>
+        enthalten.
+    </p>
+
+    <p>
+        Ist nun 2) diese Zahl <m>a'_1</m> die einzige in <m>A_1</m>, welche nicht in <m>B_1</m>
+        enthalten ist, so ist jede andere in <m>A_1</m> enthaltene Zahl <m>a_1</m> in <m>B_1</m>
+        enthalten, und folglich kleiner als <m>a'_1</m>, d. h. <m>a'_1</m> ist die größte unter
+        allen Zahlen <m>a_1</m>, mithin wird der Schnitt <m>(A_1, A_2)</m> durch die rationale
+        Zahl <m>\alpha = a'_1 = b'_2</m> hervorgebracht. Von dem anderen Schnitte
+        <m>(B_1, B_2)</m> wissen wir schon, daß alle Zahlen <m>b_1</m> in <m>B_1</m> auch in
+        <m>A_1</m>
+        <!-- page 16 (PDF 28) -->
+        enthalten und kleiner als die Zahl <m>a'_1 = b'_2</m> sind, welche in <m>B_2</m>
+        enthalten ist; jede andere in <m>B_2</m> enthaltene Zahl <m>b_2</m> muß aber größer als
+        <m>b'_2</m> sein, weil sie sonst auch kleiner als <m>a'_1</m>, also in <m>A_1</m> und
+        folglich auch in <m>B_1</m> enthalten wäre; mithin ist <m>b'_2</m> die kleinste unter
+        allen in <m>B_2</m> enthaltenen Zahlen, und folglich wird auch der Schnitt
+        <m>(B_1, B_2)</m> durch dieselbe rationale Zahl <m>\beta = b'_2 = a'_1 = \alpha</m>
+        hervorgebracht. Die beiden Schnitte sind daher nur unwesentlich verschieden.
+    </p>
+
+    <p>
+        Giebt es aber 3) in <m>A_1</m> wenigstens zwei verschiedene Zahlen <m>a'_1 = b'_2</m>
+        und <m>a''_1 = b''_2</m>, welche nicht in <m>B_1</m> enthalten sind, so giebt es deren
+        auch unendlich viele, weil alle die unendlich vielen zwischen <m>a'_1</m> und
+        <m>a''_1</m> liegenden Zahlen (<xref ref="ch1-law-2" text="custom">§. 1. II.</xref>)
+        offenbar in <m>A_1</m>, aber nicht in <m>B_1</m> enthalten sind. In diesem Falle nennen
+        wir die diesen beiden wesentlich verschiedenen Schnitten <m>(A_1, A_2)</m> und
+        <m>(B_1, B_2)</m> entsprechenden Zahlen <m>\alpha</m> und <m>\beta</m> ebenfalls
+        <em>verschieden</em> von einander, und zwar sagen wir, daß <m>\alpha</m>
+        <term>größer</term> als <m>\beta</m>, daß <m>\beta</m> <term>kleiner</term> als
+        <m>\alpha</m> ist, was wir in Zeichen sowohl durch <m>\alpha \gt \beta</m>, als durch
+        <m>\beta \lt \alpha</m> ausdrücken. Hierbei ist hervorzuheben, daß diese Definition
+        vollständig mit der früheren zusammenfällt, wenn beide Zahlen <m>\alpha</m>,
+        <m>\beta</m> rational sind.
+    </p>
+
+    <p>
+        Die nun noch übrigen möglichen Fälle sind diese. Giebt es 4) in <m>B_1</m> eine und nur
+        eine Zahl <m>b'_1 = a'_2</m>, welche nicht in <m>A_1</m> enthalten ist, so sind die
+        beiden Schnitte <m>(A_1, A_2)</m> und <m>(B_1, B_2)</m> nur unwesentlich verschieden, und
+        sie werden durch eine und dieselbe rationale Zahl <m>\alpha = a'_2 = b'_1 = \beta</m>
+        hervorgebracht. Giebt es aber 5) in <m>B_1</m> mindestens zwei verschiedene Zahlen,
+        welche nicht in <m>A_1</m> enthalten sind, so ist <m>\beta \gt \alpha</m>,
+        <m>\alpha \lt \beta</m>.
+    </p>
+
+    <p>
+        Da hiermit alle Fälle erschöpft sind, so ergiebt sich, daß von zwei verschiedenen
+        Zahlen nothwendig die eine die größere, die andere die kleinere sein muß, was zwei
+        Möglichkeiten enthält. Ein dritter Fall ist unmöglich. Dies lag zwar schon in der Wahl
+        des <em>Comparativs</em> (größer, kleiner) zur Bezeichnung der Beziehung zwischen
+        <m>\alpha</m>, <m>\beta</m>; aber diese Wahl ist erst jetzt nachträglich gerechtfertigt.
+        <!-- page 17 (PDF 29) -->
+        Gerade bei solchen Untersuchungen hat man sich auf das Sorgfältigste zu hüten, daß man
+        selbst bei dem besten Willen, ehrlich zu sein, durch eine voreilige Wahl von Ausdrücken,
+        welche anderen schon entwickelten Vorstellungen entlehnt sind, sich nicht verleiten
+        lasse, unerlaubte Uebertragungen aus dem einen Gebiete in das andere vorzunehmen.
+    </p>
+
+    <p>
+        Betrachtet man nun noch einmal genau den Fall <m>\alpha \gt \beta</m>, so ergiebt sich,
+        daß die kleinere Zahl <m>\beta</m>, wenn sie rational ist, gewiß der Classe <m>A_1</m>
+        angehört; da es nämlich in <m>A_1</m> eine Zahl <m>a'_1 = b'_2</m> giebt, welche der
+        Classe <m>B_2</m> angehört, so ist die Zahl <m>\beta</m>, mag sie die größte Zahl in
+        <m>B_1</m> oder die kleinste Zahl in <m>B_2</m> sein, gewiß <m>\leqq a'_1</m> und
+        folglich in <m>A_1</m> enthalten. Ebenso ergiebt sich aus <m>\alpha \gt \beta</m>, daß
+        die größere Zahl <m>\alpha</m>, wenn sie rational ist, gewiß der Classe <m>B_2</m>
+        angehört, weil <m>\alpha \geqq a'_1</m> ist. Vereinigt man beide Betrachtungen, so
+        erhält man folgendes Resultat: Wird ein Schnitt <m>(A_1, A_2)</m> durch die Zahl
+        <m>\alpha</m> hervorgebracht, so gehört irgend eine rationale Zahl zu der Classe
+        <m>A_1</m> oder zu der Classe <m>A_2</m>, je nachdem sie kleiner oder größer ist als
+        <m>\alpha</m>; ist die Zahl <m>\alpha</m> selbst rational, so kann sie der einen oder der
+        anderen Classe angehören.
+    </p>
+
+    <p>
+        Hieraus ergiebt sich endlich noch Folgendes. Ist <m>\alpha \gt \beta</m>, giebt es also
+        unendlich viele Zahlen in <m>A_1</m>, welche nicht in <m>B_1</m> enthalten sind, so
+        giebt es auch unendlich viele solche Zahlen, welche zugleich von <m>\alpha</m> und von
+        <m>\beta</m> verschieden sind; jede solche rationale Zahl <m>c</m> ist <m>\lt \alpha</m>,
+        weil sie in <m>A_1</m> enthalten ist, und sie ist zugleich <m>\gt \beta</m>, weil sie in
+        <m>B_2</m> enthalten ist.
     </p>
 </chapter>
