@@ -1,8 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 3. Stetigkeit der geraden Linie -->
+<!-- Original: §. 3. Stetigkeit der geraden Linie. -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Stetigkeit der geraden Linie</title>
+
+    <!-- page 9 (PDF 21): the chapter begins below the end of §. 2 -->
     <p>
-        Not yet transcribed (printed pages 9-12).
+        Von der größten Wichtigkeit ist nun aber die Thatsache, daß es in der Geraden
+        <m>L</m> unendlich viele Puncte giebt, welche keiner rationalen Zahl entsprechen.
+        Entspricht nämlich der Punct <m>p</m> der rationalen Zahl <m>a</m>, so ist bekanntlich
+        die Länge <m>op</m> <term>commensurabel</term> mit der bei der Construction benutzten
+        unabänderlichen Längeneinheit, d. h. es giebt eine dritte Länge, ein sogenanntes
+        <term>gemeinschaftliches Maß</term>, von welcher diese beiden Längen ganze Vielfache
+        sind. Aber schon die alten Griechen haben gewußt und bewiesen, daß es Längen giebt,
+        welche mit einer gegebenen Längeneinheit incommensurabel sind, z. B. die Diagonale des
+        Quadrates, dessen Seite die Längeneinheit ist. Trägt man eine solche Länge von dem
+        Puncte <m>o</m> aus auf der Geraden ab, so erhält man einen Endpunct, welcher keiner
+        rationalen Zahl entspricht. Da sich ferner leicht beweisen läßt, daß es unendlich viele
+        Längen giebt, welche mit der Längeneinheit incommensurabel sind, so können wir
+        behaupten: Die Gerade <m>L</m> ist unendlich viel reicher an Punct-Individuen, als das
+        Gebiet <m>R</m> der rationalen Zahlen an Zahl-Individuen.
+    </p>
+
+    <p>
+        Will man nun, was doch der Wunsch ist, alle Erscheinungen in der Geraden auch
+        arithmetisch verfolgen, so reichen dazu die rationalen Zahlen nicht aus, und es wird
+        daher unumgänglich nothwendig, das Instrument <m>R</m>, welches durch die Schöpfung der
+        rationalen Zahlen construirt war, wesentlich zu verfeinern durch eine Schöpfung von
+        neuen Zahlen der Art, daß das Gebiet der Zahlen dieselbe
+        <!-- page 10 (PDF 22) -->
+        Vollständigkeit oder, wie wir gleich sagen wollen, dieselbe <term>Stetigkeit</term>
+        gewinnt, wie die gerade Linie.
+    </p>
+
+    <p>
+        Die bisherigen Betrachtungen sind Allen so bekannt und geläufig, daß Viele ihre
+        Wiederholung für sehr überflüssig erachten werden. Dennoch hielt ich diese
+        Recapitulation für nothwendig, um die Hauptfrage gehörig vorzubereiten. Die bisher
+        übliche Einführung der irrationalen Zahlen knüpft nämlich geradezu an den Begriff der
+        extensiven Größen an <mdash/> welcher aber selbst nirgends streng definirt wird
+        <mdash/> und erklärt die Zahl als das Resultat der Messung einer solchen Größe durch
+        eine zweite
+        gleichartige<fn xml:id="ch3-fn-1">Der scheinbare Vorzug der Allgemeinheit dieser Definition der Zahl schwindet sofort dahin, wenn man an die complexen Zahlen denkt. Nach meiner Auffassung kann umgekehrt der Begriff des Verhältnisses zwischen zwei gleichartigen Größen erst dann klar entwickelt werden, wenn die irrationalen Zahlen schon eingeführt sind.</fn>.
+        Statt dessen fordere ich, daß die Arithmetik sich aus sich selbst heraus entwickeln
+        soll. Daß solche Anknüpfungen an nicht arithmetische Vorstellungen die nächste
+        Veranlassung zur Erweiterung des Zahlbegriffs gegeben haben, mag im Allgemeinen
+        zugegeben werden (doch ist dies bei der Einführung der complexen Zahlen entschieden
+        nicht der Fall gewesen); aber hierin liegt ganz gewiß kein Grund,<!-- The page shows a
+        speck high after "Grund", before the comma: not a mark of the text. --> diese
+        fremdartigen Betrachtungen selbst in die Arithmetik, in die Wissenschaft von den
+        Zahlen aufzunehmen. Sowie die negativen und gebrochenen rationalen Zahlen durch eine
+        freie Schöpfung hergestellt, und wie die Gesetze der Rechnungen mit diesen Zahlen auf
+        die Gesetze der Rechnungen mit ganzen positiven Zahlen zurückgeführt werden müssen und
+        können, ebenso hat man dahin zu streben, daß auch die irrationalen Zahlen durch die
+        rationalen Zahlen allein vollständig definirt werden. Nur das Wie? bleibt die Frage.
+    </p>
+
+    <p>
+        Die obige Vergleichung des Gebietes <m>R</m> der rationalen Zahlen mit einer Geraden hat
+        zu der Erkenntniß der Lückenhaftigkeit, Unvollständigkeit oder Unstetigkeit des
+        ersteren geführt, während wir der
+        <!-- page 11 (PDF 23) -->
+        Geraden Vollständigkeit, Lückenlosigkeit oder Stetigkeit zuschreiben. Worin besteht
+        denn nun eigentlich diese Stetigkeit? In der Beantwortung dieser Frage muß Alles
+        enthalten sein, und nur durch sie wird man eine wissenschaftliche Grundlage für die
+        Untersuchung <em>aller</em> stetigen Gebiete gewinnen. Mit vagen Reden über den
+        ununterbrochenen Zusammenhang in den kleinsten Theilen ist natürlich nichts erreicht;
+        es kommt darauf an, ein präcises Merkmal der Stetigkeit anzugeben, welches als Basis
+        für wirkliche Deductionen gebraucht werden kann. Lange Zeit habe ich vergeblich darüber
+        nachgedacht, aber endlich fand ich, was ich suchte. Dieser Fund wird von verschiedenen
+        Personen vielleicht verschieden beurtheilt werden, doch glaube ich, daß die Meisten
+        seinen Inhalt sehr trivial finden werden. Er besteht im Folgenden. Im vorigen
+        Paragraphen<!-- XREF: ch2, §. 2 --> ist darauf aufmerksam gemacht, daß jeder Punct <m>p</m> der Geraden eine
+        Zerlegung derselben in zwei Stücke von der Art hervorbringt, daß jeder Punct des einen
+        Stückes links von jedem Puncte des anderen liegt. Ich finde nun das Wesen der
+        Stetigkeit in der Umkehrung, also in dem folgenden Principe:
+    </p>
+
+    <!-- Original: no heading; the principle is printed as a paragraph of its own, in
+         quotation marks. The text calls it an axiom (PDF 23-24), hence the block. -->
+    <axiom xml:id="ch3-principle">
+        <statement>
+            <p>
+                <q>Zerfallen alle Puncte der Geraden in zwei Classen von der Art, daß jeder
+                Punct der ersten Classe links von jedem Puncte der zweiten Classe liegt, so
+                existirt ein und nur ein Punct, welcher diese Eintheilung aller Puncte in zwei
+                Classen, diese Zerschneidung der Geraden in zwei Stücke hervorbringt.</q>
+            </p>
+        </statement>
+    </axiom>
+
+    <p>
+        Wie schon gesagt, glaube ich nicht zu irren, wenn ich annehme, daß Jedermann die
+        Wahrheit dieser Behauptung sofort zugeben wird; die meisten meiner Leser werden sehr
+        enttäuscht sein, zu vernehmen, daß durch diese Trivialität das Geheimniß der Stetigkeit
+        enthüllt sein soll. Dazu bemerke ich Folgendes. Es ist mir sehr lieb, wenn Jedermann das
+        obige Princip so einleuchtend findet und so übereinstimmend mit seinen Vorstellungen
+        von einer Linie; denn ich bin außer Stande, irgend einen Beweis für seine Richtigkeit
+        beizubringen, und Niemand ist dazu im Stande. Die Annahme dieser Eigenschaft
+        <!-- page 12 (PDF 24) -->
+        der Linie ist nichts als ein Axiom, durch welches wir erst der Linie ihre Stetigkeit
+        zuerkennen, durch welches wir die Stetigkeit in die Linie hineindenken. Hat überhaupt
+        der Raum eine reale Existenz, so braucht er doch <em>nicht</em> nothwendig stetig zu
+        sein; unzählige seiner Eigenschaften würden dieselben bleiben, wenn er auch unstetig
+        wäre. Und wüßten wir gewiß, daß der Raum unstetig wäre, so könnte uns doch wieder
+        nichts hindern, falls es uns beliebte, ihn durch Ausfüllung seiner Lücken in Gedanken zu
+        einem stetigen zu machen; diese Ausfüllung würde aber in einer Schöpfung von neuen
+        Punct-Individuen bestehen und dem obigen Principe gemäß auszuführen sein.
     </p>
 </chapter>
