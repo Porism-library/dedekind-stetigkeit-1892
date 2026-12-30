@@ -1,0 +1,10 @@
+entry: ch2
+decisions:
+  - pdf_page: 21
+    where: "last paragraph, \"Den Gesetzen I, II, III des vorigen Paragraphen\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "conventions.md (citing a law) asks for the printed words plus an XREF comment when the law is in another entry; the three direct xrefs into ch1-law-1..3 became 'I', 'II', 'III', each followed by <!-- XREF: ch1, I/II/III -->. The printed words are unchanged (reviewer and transcriber agree on them; this session could not open the page image). The xrefs to this entry's own laws ch2-law-1..3 stay."
+summary: "One finding, a convention point: the citations of § 1's laws I, II, III were direct xrefs into ch1 and are now the printed numerals with XREF comments, as conventions.md requires. Nothing else was reported, and the notes list no slips of the original."
