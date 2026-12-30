@@ -1,8 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 5. Stetigkeit des Gebietes der reellen Zahlen -->
+<!-- Original: §. 5. Stetigkeit des Gebietes der reellen Zahlen -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Stetigkeit des Gebietes der reellen Zahlen</title>
+
+    <!-- page 17 (PDF 29): the chapter begins below the end of § 4 -->
     <p>
-        Not yet transcribed (printed pages 17-19).
+        Zufolge der eben festgesetzten Unterscheidungen bildet nun<!-- a speck between "nun" and "das" on the page, not a mark --> das
+        System <m>\mathfrak{R}</m> aller reellen<!-- a speck after "reellen" on the page, not a mark --> Zahlen
+        ein wohlgeordnetes Gebiet von einer Dimension; hiermit soll weiter nichts gesagt sein,
+        als daß folgende Gesetze herrschen.
     </p>
+
+    <!-- page 18 (PDF 30) -->
+    <!-- Original: I. (a law, no heading; printed as the start of a paragraph) -->
+    <fact xml:id="ch5-law-1">
+        <title>I</title>
+        <statement>
+            <p>
+                Ist <m>\alpha \gt \beta</m>, und <m>\beta \gt \gamma</m>, so ist auch
+                <m>\alpha \gt \gamma</m>.
+            </p>
+        </statement>
+    </fact>
+    <!-- The following sentence continues the printed paragraph of law I. -->
+    <p>
+        Wir wollen sagen, daß die Zahl <m>\beta</m> <term>zwischen</term> den Zahlen
+        <m>\alpha</m>, <m>\gamma</m> liegt.
+    </p>
+
+    <!-- Original: II. -->
+    <fact xml:id="ch5-law-2">
+        <title>II</title>
+        <statement>
+            <p>
+                Sind <m>\alpha</m>, <m>\gamma</m> zwei verschiedene Zahlen, so giebt es immer
+                unendlich viele verschiedene Zahlen <m>\beta</m>, welche zwischen <m>\alpha</m>,
+                <m>\gamma</m> liegen.
+            </p>
+        </statement>
+    </fact>
+
+    <!-- Original: III. -->
+    <fact xml:id="ch5-law-3">
+        <title>III</title>
+        <statement>
+            <p>
+                Ist <m>\alpha</m> eine bestimmte Zahl, so zerfallen alle Zahlen des Systems
+                <m>\mathfrak{R}</m> in zwei Classen <m>\mathfrak{A}_1</m> und
+                <m>\mathfrak{A}_2</m>, deren jede unendlich viele Individuen enthält; die erste
+                Classe <m>\mathfrak{A}_1</m> umfaßt alle die Zahlen <m>\alpha_1</m>, welche
+                <m>\lt \alpha</m> sind, die zweite Classe <m>\mathfrak{A}_2</m> umfaßt alle die
+                Zahlen <m>\alpha_2</m>, welche <m>\gt \alpha</m> sind; die Zahl <m>\alpha</m>
+                selbst kann nach Belieben der ersten oder der zweiten Classe zugetheilt werden,
+                und sie ist dann entsprechend die größte Zahl der ersten oder die kleinste Zahl
+                der zweiten Classe. In jedem Falle ist die Zerlegung des Systems
+                <m>\mathfrak{R}</m> in die beiden Classen <m>\mathfrak{A}_1</m>,
+                <m>\mathfrak{A}_2</m> von der Art, daß jede Zahl der ersten Classe
+                <m>\mathfrak{A}_1</m> kleiner als jede Zahl der zweiten Classe
+                <m>\mathfrak{A}_2</m> ist, und wir sagen, daß diese Zerlegung durch die Zahl
+                <m>\alpha</m> <term>hervorgebracht</term> wird.
+            </p>
+        </statement>
+    </fact>
+
+    <p>
+        Der Kürze halber, und um den Leser nicht zu ermüden, unterdrücke ich die Beweise dieser
+        Sätze, welche unmittelbar aus den Definitionen des vorhergehenden Paragraphen folgen.
+    </p>
+
+    <p>
+        Außer diesen Eigenschaften besitzt aber das Gebiet <m>\mathfrak{R}</m> auch
+        <em>Stetigkeit</em>, d. h. es gilt folgender Satz:
+    </p>
+
+    <!-- Original: IV. (a law, no heading; printed as the start of a paragraph, followed by "Beweis.") -->
+    <fact xml:id="ch5-law-4">
+        <title>IV</title>
+        <statement>
+            <p>
+                Zerfällt das System <m>\mathfrak{R}</m> aller reellen Zahlen in zwei Classen
+                <m>\mathfrak{A}_1</m>, <m>\mathfrak{A}_2</m> von der Art, daß jede Zahl
+                <m>\alpha_1</m> der Classe <m>\mathfrak{A}_1</m> kleiner ist als jede Zahl
+                <m>\alpha_2</m> der Classe <m>\mathfrak{A}_2</m>, so existirt eine und nur eine
+                Zahl <m>\alpha</m>, durch welche diese Zerlegung hervorgebracht wird.
+            </p>
+        </statement>
+        <!-- Original: "Beweis." (spaced type) -->
+        <proof>
+            <p>
+                Durch die Zerlegung oder den Schnitt von <m>\mathfrak{R}</m> in
+                <m>\mathfrak{A}_1</m> und <m>\mathfrak{A}_2</m> ist zugleich ein Schnitt
+                <m>(A_1, A_2)</m> des Systems <m>R</m> aller rationalen Zahlen gegeben, welcher
+                dadurch definirt wird, daß <m>A_1</m> alle rationalen Zahlen der Classe
+                <m>\mathfrak{A}_1</m>, und <m>A_2</m> alle übrigen rationalen Zahlen, d. h. alle
+                rationalen Zahlen der Classe <m>\mathfrak{A}_2</m> enthält. Es sei <m>\alpha</m>
+                die völlig bestimmte Zahl, welche diesen Schnitt <m>(A_1, A_2)</m>
+                hervorbringt. Ist nun <m>\beta</m> irgend eine von <m>\alpha</m> verschiedene
+                Zahl, so giebt es immer unendlich viele rationale Zahlen <m>c</m>, welche
+                zwischen <m>\alpha</m> und
+                <!-- page 19 (PDF 31) -->
+                <m>\beta</m> liegen. Ist <m>\beta \lt \alpha</m>, so ist <m>c \lt \alpha</m>;
+                mithin gehört <m>c</m> der Classe <m>A_1</m> und folglich auch der Classe
+                <m>\mathfrak{A}_1</m> an, und da zugleich <m>\beta \lt c</m> ist, so gehört auch
+                <m>\beta</m> derselben Classe <m>\mathfrak{A}_1</m> an, weil jede Zahl in
+                <m>\mathfrak{A}_2</m> größer ist als jede Zahl <m>c</m> in <m>\mathfrak{A}_1</m>.
+                Ist aber <m>\beta \gt \alpha</m>, so ist <m>c \gt \alpha</m>; mithin gehört
+                <m>c</m> der Classe <m>A_2</m> und folglich auch der Classe
+                <m>\mathfrak{A}_2</m> an, und da zugleich <m>\beta \gt c</m> ist, so gehört auch
+                <m>\beta</m> derselben Classe <m>\mathfrak{A}_2</m> an, weil jede Zahl in
+                <m>\mathfrak{A}_1</m> kleiner ist als jede Zahl <m>c</m> in <m>\mathfrak{A}_2</m>.
+                Mithin gehört jede von <m>\alpha</m> verschiedene Zahl <m>\beta</m> der Classe
+                <m>\mathfrak{A}_1</m> oder der Classe <m>\mathfrak{A}_2</m> an, je nachdem
+                <m>\beta \lt \alpha</m> oder <m>\beta \gt \alpha</m> ist; folglich ist
+                <m>\alpha</m> selbst entweder die größte Zahl in <m>\mathfrak{A}_1</m> oder die
+                kleinste Zahl in <m>\mathfrak{A}_2</m>, d. h. <m>\alpha</m> ist eine und
+                offenbar die einzige Zahl, durch welche die Zerlegung von <m>\mathfrak{R}</m> in
+                die Classen <m>\mathfrak{A}_1</m>, <m>\mathfrak{A}_2</m> hervorgebracht wird.
+                Was zu beweisen war.
+            </p>
+        </proof>
+    </fact>
 </chapter>

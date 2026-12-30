@@ -1,0 +1,3 @@
+entry: ch5
+decisions: []
+summary: "The single reviewer (claude) reported no findings for PDF 29-31, and notes.md lists no slips of the original and no errata apply; nothing to fix, source/entries/ch5.ptx is unchanged. I could not make an independent check of the scan: shell commands (./scan) were denied in this session and the page-image file names could not be listed."
