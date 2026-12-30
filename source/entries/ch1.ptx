@@ -1,8 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 1. Eigenschaften der rationalen Zahlen -->
+<!-- Original: §. 1. Eigenschaften der rationalen Zahlen -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Eigenschaften der rationalen Zahlen</title>
+
+    <!-- page 5 (PDF 17) -->
     <p>
-        Not yet transcribed (printed pages 5-7).
+        Die Entwickelung der Arithmetik der rationalen Zahlen wird hier zwar vorausgesetzt,
+        doch halte ich es für gut, einige Hauptmomente ohne Discussion hervorzuheben, nur um
+        den Standpunct von vornherein zu bezeichnen, den ich im Folgenden einnehme. Ich sehe
+        die ganze Arithmetik als eine nothwendige oder wenigstens natürliche Folge des
+        einfachsten arithmetischen Actes, des Zählens, an, und das Zählen selbst ist nichts
+        Anderes als die successive Schöpfung der unendlichen Reihe der positiven ganzen
+        Zahlen, in welcher jedes Individuum durch das unmittelbar vorhergehende definirt wird;
+        der einfachste Act ist der Uebergang von einem schon erschaffenen Individuum zu dem
+        darauf folgenden neu zu erschaffenden. Die Kette dieser Zahlen bildet an sich schon
+        ein überaus nützliches Hülfsmittel für den menschlichen Geist, und sie bietet einen
+        unerschöpflichen Reichthum an merkwürdigen Gesetzen dar, zu welchen man durch die
+        Einführung der vier arithmetischen Grundoperationen gelangt. Die Addition ist die
+        Zusammenfassung einer beliebigen Wiederholung des obigen einfachsten Actes zu einem
+        einzigen Acte, und aus ihr entspringt auf dieselbe Weise die Multiplication. Während
+        diese beiden Operationen stets ausführbar sind, zeigen die umgekehrten Operationen,
+        die Subtraction und Division, nur eine beschränkte Zulässigkeit. Welches nun
+        <!-- page 6 (PDF 18) -->
+        auch die nächste Veranlassung gewesen sein mag, welche Vergleichungen oder Analogieen
+        mit Erfahrungen, Anschauungen dazu geführt haben mögen, bleibe dahin gestellt; genug,
+        gerade diese Beschränktheit in der Ausführbarkeit der indirecten Operationen ist
+        jedesmal die eigentliche Ursache eines neuen Schöpfungsactes geworden; so sind die
+        negativen und gebrochenen Zahlen durch den menschlichen Geist erschaffen, und es ist
+        in dem System aller rationalen Zahlen ein Instrument von unendlich viel größerer
+        Vollkommenheit gewonnen. Dieses System, welches ich mit <m>R</m> bezeichnen will,
+        besitzt vor allen Dingen eine <term>Vollständigkeit</term> und
+        <term>Abgeschlossenheit</term>, welche ich an einem anderen
+        Orte<fn><pubtitle>Vorlesungen über Zahlentheorie</pubtitle> von P. G. Lejeune Dirichlet. Zweite Auflage. §. 159.</fn>
+        als Merkmal eines <term>Zahlkörpers</term> bezeichnet habe, und welche darin besteht,
+        daß die vier Grundoperationen mit je zwei Individuen in <m>R</m> stets ausführbar
+        sind, d. h. daß das Resultat derselben stets wieder ein bestimmtes Individuum in
+        <m>R</m> ist, wenn man den einzigen Fall der Division durch die Zahl Null ausnimmt.
     </p>
+
+    <p>
+        Für unseren nächsten Zweck ist aber noch wichtiger eine andere Eigenschaft des
+        Systems <m>R</m>, welche man dahin aussprechen kann, daß das System <m>R</m> ein
+        wohlgeordnetes, nach zwei entgegengesetzten Seiten hin unendliches Gebiet von einer
+        Dimension bildet. Was damit gemeint sein soll, ist durch die Wahl der Ausdrücke,
+        welche geometrischen Vorstellungen entlehnt sind, hinreichend angedeutet; um so
+        nothwendiger ist es, die entsprechenden rein arithmetischen Eigenthümlichkeiten
+        hervorzuheben, damit es auch nicht einmal den Anschein behält, als bedürfte die
+        Arithmetik solcher ihr fremden Vorstellungen.
+    </p>
+
+    <p>
+        Soll ausgedrückt werden, daß die Zeichen <m>a</m> und <m>b</m> eine und dieselbe
+        rationale Zahl bedeuten, so setzt man sowohl <m>a = b</m> wie <m>b = a</m>. Die
+        Verschiedenheit zweier rationalen Zahlen <m>a</m>, <m>b</m> zeigt sich darin, daß die
+        Differenz <m>a - b</m> entweder einen positiven oder einen negativen Werth hat. Im
+        ersten Falle heißt <m>a</m> <term>größer</term> als <m>b</m>,
+        <!-- page 7 (PDF 19) -->
+        <m>b</m> <term>kleiner</term> als <m>a</m>, was auch durch die Zeichen <m>a \gt b</m>,
+        <m>b \lt a</m> angedeutet
+        wird<fn>Es ist also im Folgenden immer das sogenannte <q>algebraische</q> größer und kleiner sein gemeint, wenn nicht das Wort <q>absolut</q> hinzugefügt wird.</fn>.
+        Da im zweiten Falle <m>b - a</m> einen positiven Werth hat, so ist <m>b \gt a</m>,
+        <m>a \lt b</m>. Hinsichtlich dieser doppelten Möglichkeit in der Art der
+        Verschiedenheit gelten nun folgende Gesetze.
+    </p>
+
+    <!-- Original: I. (a law, no heading; printed as the start of a paragraph) -->
+    <fact xml:id="ch1-law-1">
+        <title>I</title>
+        <statement>
+            <p>
+                Ist <m>a \gt b</m>, und <m>b \gt c</m>, so ist <m>a \gt c</m>.
+            </p>
+        </statement>
+    </fact>
+    <!-- The following sentences continue the printed paragraph of law I. -->
+    <p>
+        Wir wollen jedesmal, wenn <m>a</m>, <m>c</m> zwei verschiedene (oder ungleiche)
+        Zahlen sind, und wenn <m>b</m> größer als die eine, kleiner als die andere ist, ohne
+        Scheu vor dem Anklang an geometrische Vorstellungen dies kurz so ausdrücken: <m>b</m>
+        liegt <term>zwischen</term> den beiden Zahlen <m>a</m>, <m>c</m>.
+    </p>
+
+    <!-- Original: II. -->
+    <fact xml:id="ch1-law-2">
+        <title>II</title>
+        <statement>
+            <p>
+                Sind <m>a</m>, <m>c</m> zwei verschiedene Zahlen, so giebt es immer unendlich
+                viele verschiedene Zahlen <m>b</m>, welche zwischen <m>a</m>, <m>c</m> liegen.
+            </p>
+        </statement>
+    </fact>
+
+    <!-- Original: III. -->
+    <fact xml:id="ch1-law-3">
+        <title>III</title>
+        <statement>
+            <p>
+                Ist <m>a</m> eine bestimmte Zahl, so zerfallen alle Zahlen des Systems
+                <m>R</m> in zwei Classen, <m>A_1</m> und <m>A_2</m>, deren jede unendlich viele
+                Individuen enthält; die erste Classe <m>A_1</m> umfaßt alle Zahlen <m>a_1</m>,
+                welche <m>\lt a</m> sind, die zweite Classe <m>A_2</m> umfaßt alle Zahlen
+                <m>a_2</m>, welche <m>\gt a</m> sind; die Zahl <m>a</m> selbst kann nach Belieben
+                der ersten oder der zweiten Classe zugetheilt werden, und sie ist dann
+                entsprechend die größte Zahl der ersten oder die kleinste Zahl der zweiten
+                Classe. In jedem Falle ist die Zerlegung des Systems <m>R</m> in die beiden
+                Classen <m>A_1</m>, <m>A_2</m> von der Art, daß jede Zahl der ersten Classe
+                <m>A_1</m> kleiner als jede Zahl der zweiten Classe <m>A_2</m> ist.
+            </p>
+        </statement>
+    </fact>
 </chapter>
