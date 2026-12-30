@@ -1,7 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints no heading "Vorwort": page 1 carries the book's title, "Stetigkeit und irrationale Zahlen.", as a heading over a short rule (listed in left-out.yml). "Vorwort" is the title in the contents (PDF 11), and the text calls itself "dieses Vorwort" (PDF 15). -->
     <title>Vorwort</title>
+    <!-- page 1 (PDF 13) -->
     <p>
-        Not yet transcribed (printed pages 1-3).
+        Die Betrachtungen, welche den Gegenstand dieser kleinen Schrift
+        bilden, stammen aus dem Herbst des Jahres 1858. Ich befand mich
+        damals als Professor am eidgenössischen Polytechnicum zu Zürich
+        zum ersten Male in der Lage, die Elemente der Differentialrechnung
+        vortragen zu müssen, und fühlte dabei empfindlicher als jemals
+        früher den Mangel einer wirklich wissenschaftlichen Begründung der
+        Arithmetik. Bei dem Begriffe der Annäherung einer veränderlichen
+        Größe an einen festen<!-- a speck on the line after "festen", not a full stop --> Grenzwerth und namentlich bei dem Beweise
+        des Satzes, daß jede Größe, welche beständig, aber nicht über alle
+        Grenzen wächst, sich gewiß einem Grenzwerth nähern muß, nahm
+        ich meine Zuflucht zu geometrischen Evidenzen. Auch jetzt halte ich
+        ein solches Heranziehen geometrischer Anschauung bei dem ersten Unterrichte
+        in der Differentialrechnung vom didaktischen Standpuncte aus
+        für außerordentlich nützlich, ja unentbehrlich, wenn man nicht gar
+        zu viel Zeit verlieren will. Aber daß diese Art der Einführung in
+        die Differentialrechnung keinen Anspruch auf Wissenschaftlichkeit machen
+        kann, wird wohl Niemand leugnen. Für mich war damals dies
+        Gefühl der Unbefriedigung ein so überwältigendes, daß ich den festen
+        Entschluß faßte, so lange nachzudenken, bis ich eine rein arithmetische
+        und völlig strenge Begründung der Principien der Infinitesimalanalysis
+        <!-- page 2 (PDF 14) -->
+        gefunden haben würde. Man sagt so häufig, die Differentialrechnung
+        beschäftige sich mit den stetigen Größen, und doch wird
+        nirgends eine Erklärung von dieser Stetigkeit gegeben, und auch die
+        strengsten Darstellungen der Differentialrechnung gründen ihre Beweise
+        nicht auf die Stetigkeit, sondern sie appelliren entweder mit
+        mehr oder weniger Bewußtsein an geometrische, oder durch die Geometrie
+        veranlaßte Vorstellungen, oder aber sie stützen sich auf solche
+        Sätze, welche selbst nie rein arithmetisch bewiesen sind. Zu diesen
+        gehört z. B. der oben erwähnte Satz, und eine genauere Untersuchung
+        überzeugte mich, daß dieser oder<!-- a speck after "oder", not a mark --> auch jeder mit ihm äquivalente
+        Satz gewissermaßen als ein hinreichendes<!-- a speck on the line after "hinreichendes", not a full stop --> Fundament für die Infinitesimalanalysis
+        angesehen werden kann. Es kam nur noch darauf
+        an, seinen eigentlichen Ursprung in den Elementen der Arithmetik
+        zu entdecken und hiermit zugleich eine wirkliche Definition von dem
+        Wesen der Stetigkeit zu gewinnen. Dies gelang mir am 24. November
+        1858, und wenige Tage darauf theilte ich das Ergebniß
+        meines Nachdenkens meinem theuren Freunde Durège mit, was zu
+        einer langen und lebhaften Unterhaltung führte. Später habe ich
+        wohl dem einen oder anderen meiner Schüler diese Gedanken über
+        eine wissenschaftliche Begründung der Arithmetik auseinandergesetzt,
+        auch hier in Braunschweig in dem wissenschaftlichen Verein der
+        Professoren einen Vortrag über diesen Gegenstand gehalten, aber zu
+        einer eigentlichen Publication konnte ich mich nicht recht entschließen,
+        weil erstens die Darstellung nicht ganz leicht, und weil außerdem die
+        Sache selbst so wenig fruchtbar ist. Indessen hatte ich doch schon
+        halb und halb daran gedacht, dieses Thema zum Gegenstande dieser
+        Gelegenheitsschrift zu wählen, als vor wenigen Tagen, am 14. März,
+        die Abhandlung: <articletitle>Die Elemente der Functionenlehre</articletitle>, von E. Heine
+        (<pubtitle>Crelle's Journal</pubtitle>, Bd. 74) durch die Güte ihres hochverehrten
+        Verfassers in meine Hände gelangte und mich in meinem Entschlusse
+        bestärkte. Dem Wesen nach stimme ich zwar vollständig mit dem
+        Inhalte dieser Schrift überein, wie es ja nicht anders sein kann, aber
+        <!-- page 3 (PDF 15) -->
+        ich will freimüthig gestehen, daß meine Darstellung mir der Form
+        nach einfacher zu sein und den eigentlichen Kernpunct präciser hervorzuheben
+        scheint. Und während ich an diesem Vorwort schreibe
+        (20. März 1872), erhalte ich die interessante Abhandlung: <articletitle>Ueber
+        die Ausdehnung eines Satzes aus der Theorie der trigonometrischen
+        Reihen</articletitle>, von G. Cantor (<pubtitle>Math. Annalen</pubtitle> von Clebsch und
+        Neumann, Bd. 5), für welche ich dem scharfsinnigen Verfasser
+        meinen besten Dank sage. Wie ich bei raschem Durchlesen finde,
+        so stimmt das Axiom in §. 2 derselben, abgesehen von der äußeren
+        Form der Einkleidung, vollständig mit Dem überein, was ich unten
+        in <xref ref="ch3" text="custom">§. 3</xref> als das Wesen der Stetigkeit bezeichne. Welchen Nutzen
+        aber die, wenn auch nur begriffliche Unterscheidung von reellen Zahlgrößen
+        noch höherer Art gewähren wird, vermag ich gerade nach
+        meiner Auffassung des in sich vollkommenen reellen Zahlgebietes
+        noch nicht zu erkennen.
     </p>
 </preface>
