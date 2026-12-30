@@ -1,8 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 6. Rechnungen mit reellen Zahlen -->
+<!-- Original: §. 6. Rechnungen mit reellen Zahlen. -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Rechnungen mit reellen Zahlen</title>
+
+    <!-- page 19 (PDF 31): the chapter begins below the end of §. 5 -->
     <p>
-        Not yet transcribed (printed pages 19-22).
+        Um irgend eine Rechnung mit zwei reellen Zahlen <m>\alpha</m>, <m>\beta</m> auf die
+        Rechnungen mit rationalen Zahlen zurückzuführen, kommt es nur darauf an, aus den
+        Schnitten <m>(A_1, A_2)</m> und <m>(B_1, B_2)</m>, welche durch die Zahlen
+        <m>\alpha</m> und <m>\beta</m> im Systeme <m>R</m> hervorgebracht werden, den Schnitt
+        <m>(C_1, C_2)</m> zu definiren, welcher dem Rechnungsresultate <m>\gamma</m> entsprechen
+        soll. Ich beschränke mich hier auf die Durchführung des einfachsten Beispieles, der
+        Addition.
+    </p>
+
+    <p>
+        Ist <m>c</m> irgend eine rationale Zahl, so nehme man sie in die Classe <m>C_1</m> auf,
+        wenn es eine Zahl <m>a_1</m> in <m>A_1</m> und eine Zahl <m>b_1</m> in <m>B_1</m> von
+        der Art giebt, daß ihre Summe <m>a_1 + b_1 \geqq c</m> wird; alle anderen rationalen
+        Zahlen <m>c</m> nehme man in die Classe <m>C_2</m> auf. Diese Eintheilung aller
+        rationalen Zahlen in die beiden Classen <m>C_1</m>, <m>C_2</m> bildet offenbar einen
+        Schnitt, weil jede Zahl <m>c_1</m> in <m>C_1</m> kleiner ist als jede Zahl <m>c_2</m> in
+        <m>C_2</m>. Sind nun beide Zahlen <m>\alpha</m>, <m>\beta</m> rational, so ist jede
+        <!-- page 20 (PDF 32) -->
+        in <m>C_1</m> enthaltene Zahl <m>c_1 \leqq \alpha + \beta</m>, weil
+        <m>a_1 \leqq \alpha</m>, <m>b_1 \leqq \beta</m>, also auch
+        <m>a_1 + b_1 \leqq \alpha + \beta</m> ist; wäre ferner eine in <m>C_2</m> enthaltene
+        Zahl <m>c_2 \lt \alpha + \beta</m>, also <m>\alpha + \beta = c_2 + p</m>, wo <m>p</m>
+        eine positive rationale Zahl bedeutet, so wäre
+        <md>
+            c_2 = (\alpha - \tfrac{1}{2}p) + (\beta - \tfrac{1}{2}p),
+        </md>
+        was im Widerspruch mit der Definition der Zahl <m>c_2</m> steht, weil
+        <m>\alpha - \tfrac{1}{2}p</m> eine Zahl in <m>A_1</m>, und
+        <m>\beta - \tfrac{1}{2}p</m> eine Zahl in <m>B_1</m> ist; folglich ist jede in
+        <m>C_2</m> enthaltene Zahl <m>c_2 \geqq \alpha + \beta</m>. Mithin wird in diesem Falle
+        der Schnitt <m>(C_1, C_2)</m> durch die Summe <m>\alpha + \beta</m> hervorgebracht. Man
+        verstößt daher nicht gegen die in der Arithmetik der rationalen Zahlen geltende
+        Definition, wenn man in allen Fällen unter der <term>Summe</term> <m>\alpha + \beta</m>
+        von zwei beliebigen reellen Zahlen <m>\alpha</m>, <m>\beta</m> diejenige Zahl
+        <m>\gamma</m> versteht, durch welche der Schnitt <m>(C_1, C_2)</m> hervorgebracht wird.
+        Ist ferner nur eine der beiden Zahlen <m>\alpha</m>, <m>\beta</m>, z. B. <m>\alpha</m>,
+        rational, so überzeugt man sich leicht, daß es keinen Einfluß auf die Summe
+        <m>\gamma = \alpha + \beta</m> hat, ob man die Zahl <m>\alpha</m> in die Classe
+        <m>A_1</m> oder in die Classe <m>A_2</m> aufnimmt.
+    </p>
+
+    <p>
+        Ebenso wie die Addition lassen sich auch die übrigen Operationen der sogenannten
+        Elementar-Arithmetik definiren, nämlich die Bildung der Differenzen, Producte,
+        Quotienten, Potenzen, Wurzeln, Logarithmen, und man gelangt auf diese Weise zu
+        wirklichen Beweisen von Sätzen (wie z. B. <m>\sqrt{2} \cdot \sqrt{3} = \sqrt{6}</m>),
+        welche meines Wissens bisher nie bewiesen sind. Die Weitläufigkeiten, welche bei den
+        Definitionen der complicirteren Operationen zu befürchten sind, liegen theils in der
+        Natur der Sache, zum größten Theil aber lassen sie sich vermeiden. Sehr nützlich ist in
+        dieser Beziehung der Begriff eines <term>Intervalls</term>, d. h. eines Systems
+        <m>A</m> von rationalen Zahlen, welches folgende charakteristische Eigenschaft besitzt:
+        sind <m>a</m> und <m>a'</m> Zahlen des Systems <m>A</m>, so sind auch alle zwischen
+        <m>a</m> und <m>a'</m> liegenden rationalen Zahlen in <m>A</m> enthalten. Das System
+        <m>R</m> aller rationalen Zahlen, ebenso die beiden Classen eines jeden Schnittes sind
+        Intervalle. Giebt es aber eine rationale Zahl <m>a_1</m>, welche kleiner,
+        <!-- page 21 (PDF 33) -->
+        und eine rationale Zahl <m>a_2</m>, welche größer ist, als jede Zahl des Intervalls
+        <m>A</m>, so heiße <m>A</m> ein <term>endliches Intervall</term>; es giebt dann offenbar
+        unendlich viele Zahlen von derselben Beschaffenheit wie <m>a_1</m>, und unendlich viele
+        Zahlen von derselben Beschaffenheit wie <m>a_2</m>; das ganze Gebiet <m>R</m> zerfällt
+        in drei Stücke <m>A_1</m>, <m>A</m>, <m>A_2</m>, und es treten zwei vollständig
+        bestimmte rationale oder irrationale Zahlen <m>\alpha_1</m>, <m>\alpha_2</m> auf, welche
+        resp. die <term>untere</term> und <term>obere</term> (oder die <term>kleinere</term>
+        und <term>größere</term>) <term>Grenze</term> des Intervalls <m>A</m> genannt werden
+        können; die untere Grenze <m>\alpha_1</m> ist durch den Schnitt bestimmt, bei welchem
+        die erste Classe durch das System <m>A_1</m> gebildet wird, und die obere Grenze
+        <m>\alpha_2</m> durch den Schnitt, bei welchem <m>A_2</m> die zweite Classe bildet. Von
+        jeder rationalen oder irrationalen Zahl <m>\alpha</m>, welche zwischen
+        <m>\alpha_1</m> und <m>\alpha_2</m> liegt, mag gesagt werden, sie liege
+        <term>innerhalb</term> des Intervalls <m>A</m>. Sind alle Zahlen eines Intervalls
+        <m>A</m> auch Zahlen eines Intervalls <m>B</m>, so heiße <m>A</m> ein
+        <term>Stück</term> von <m>B</m>.
+    </p>
+
+    <p>
+        Noch viel größere Weitläufigkeiten scheinen in Aussicht zu stehen, wenn man dazu
+        übergehen will, die unzähligen Sätze der Arithmetik der rationalen Zahlen (wie z. B. den
+        Satz <m>(a + b)c = ac + bc</m>) auf beliebige reelle Zahlen zu übertragen. Dem ist
+        jedoch nicht so; man überzeugt sich bald, daß hier Alles darauf ankommt, nachzuweisen,
+        daß die arithmetischen Operationen selbst eine gewisse Stetigkeit besitzen. Was ich
+        hiermit meine, will ich in die Form eines allgemeinen Satzes einkleiden:
+    </p>
+
+    <!-- The general theorem is printed in quotation marks, run into the paragraph that
+         goes on after it ("Die abschreckende Schwerfälligkeit ..."), not set off as a
+         theorem. Kept as a quotation in the paragraph. -->
+    <p>
+        <q>Ist die Zahl <m>\lambda</m> das Resultat einer mit den Zahlen
+        <m>\alpha, \beta, \gamma \dots</m> angestellten Rechnung, und liegt <m>\lambda</m>
+        innerhalb des Intervalls <m>L</m>, so lassen sich Intervalle <m>A, B, C \dots</m>
+        angeben, innerhalb deren die Zahlen <m>\alpha, \beta, \gamma \dots</m> liegen, und von
+        der Art, daß das Resultat derselben Rechnung, in welcher die Zahlen
+        <m>\alpha, \beta, \gamma \dots</m> durch beliebige Zahlen der Intervalle
+        <m>A, B, C \dots</m> ersetzt werden, jedesmal eine innerhalb des Intervalls <m>L</m>
+        liegende Zahl wird.</q> Die abschreckende Schwerfälligkeit aber, welche dem Ausspruche
+        eines solchen Satzes anklebt, überzeugt uns, daß hier etwas geschehen muß, um der
+        <!-- page 22 (PDF 34) -->
+        Sprache zu Hülfe zu kommen; dies wird in der That auf die vollkommenste Weise
+        erreicht, wenn man die Begriffe der <em>veränderlichen Größen</em>, der
+        <em>Functionen</em>, der <em>Grenzwerthe</em> einführt, und zwar wird es das
+        Zweckmäßigste sein, schon die Definitionen der einfachsten arithmetischen Operationen
+        auf diese Begriffe zu gründen, was hier jedoch nicht weiter ausgeführt werden kann.
     </p>
 </chapter>
