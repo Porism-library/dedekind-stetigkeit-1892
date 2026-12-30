@@ -1,0 +1,10 @@
+entry: ch6
+decisions:
+  - pdf_page: 34
+    where: "last paragraph, lines 2-3: 'der veränderlichen Größen, der Functionen, der Grenzwerthe'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the three spaced, as the reviewer says. They are only named here as concepts to be brought in, not defined (Grenzwerth is defined in § 7, where it is marked again), so <em> for the spacing is right and <term> belongs at the defining place. No change."
+summary: "One finding from one reviewer, a doubtful <em>-versus-<term> choice on PDF 34. The page shows the three words spaced but only named, not defined, so <em> stays and the finding is rejected. The entry is unchanged."
