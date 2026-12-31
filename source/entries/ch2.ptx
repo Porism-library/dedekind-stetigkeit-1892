@@ -75,7 +75,7 @@
         <!-- page 9 (PDF 21) -->
         Individuum in <m>L</m>. Entsprechen den beiden Zahlen <m>a</m>, <m>b</m> resp. die
         beiden Puncte <m>p</m>, <m>q</m>, und ist <m>a \gt b</m>, so liegt <m>p</m> rechts von
-        <m>q</m>. Den Gesetzen I<!-- XREF: ch1, I -->,
+        <m>q</m>. Den Gesetzen <xref ref="ch1" text="custom">I</xref>,
         II<!-- XREF: ch1, II -->,
         III<!-- XREF: ch1, III --> des vorigen Paragraphen entsprechen
         vollständig die Gesetze <xref ref="ch2-law-1" text="custom">I</xref>,
